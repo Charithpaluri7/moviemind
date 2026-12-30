@@ -1,0 +1,22 @@
+# Environment variables & secrets
+.env
+server/.env
+client/.env
+
+# Node dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python virtual environment & cache
+ml-service/venv/
+__pycache__/
+*.pyc
+
+# Large ML datasets & model artifacts (keep code, skip heavy files)
+ml-service/data/
+ml-service/artifacts/
+
+# OS / Editor junk
+.DS_Store
+.vscode/
